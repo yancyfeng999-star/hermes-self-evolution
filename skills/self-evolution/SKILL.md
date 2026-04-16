@@ -29,9 +29,9 @@ After meaningful work, ask yourself:
 Would I benefit from knowing this in a future session?
 ```
 
-If NO → done, move on.
+If NO -> done, move on.
 
-If YES → classify and save:
+If YES -> classify and save:
 
 | What is it? | Where it goes |
 |-------------|---------------|
